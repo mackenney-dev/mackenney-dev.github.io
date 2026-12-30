@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuel Mackenney</title>
+<meta name="description" content="Manuel Mackenney, developer. Projects in Python, Lua and Java.">
+<meta name="color-scheme" content="dark">
+<style>
+@font-face { font-family: "Plex"; font-weight: 400; font-display: swap; src: url(fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Plex"; font-weight: 600; font-display: swap; src: url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2"); }
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100vh; background: #0d1117; color: #f0f3f6; font: 400 17px/1.4 "Plex", system-ui, sans-serif; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: url(lines.svg) center / cover; }
+main { display: grid; grid-template-columns: 300px 1fr; gap: 56px; align-items: center; width: min(1120px, 100% - 40px); min-height: 100vh; margin: auto; padding: 56px 0; }
+.photo { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: 50%; border: 1px solid #3d444d; background: #151b23; }
+h1 { margin: 24px 0 6px; font-size: 34px; font-weight: 600; line-height: 1.1; letter-spacing: -.02em; }
+a { color: inherit; text-decoration: none; }
+header a { color: #8ab4e8; text-decoration: underline; text-underline-offset: 4px; }
+ul { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 0; list-style: none; }
+li > * { display: block; height: 100%; padding: 24px; border: 1px solid #2b3440; border-radius: 10px; background: #141a21; }
+li > a { transition: border-color .15s, background .15s; }
+li > a:hover { border-color: #6b7f97; background: #19212a; }
+a:focus-visible { outline: 2px solid #8ab4e8; outline-offset: 3px; }
+strong { display: block; margin-bottom: 4px; font-size: 20px; font-weight: 600; line-height: 1.25; }
+small { font-size: 15px; color: #9aa4b0; }
+@media (max-width: 1000px) {
+  main { grid-template-columns: 1fr; gap: 36px; align-content: center; max-width: 640px; }
+  .photo { width: 168px; }
+}
+@media (max-width: 560px) { ul { grid-template-columns: 1fr; } li > * { padding: 18px 20px; } main { padding: 40px 0; } }
+@media (prefers-reduced-motion: reduce) { li > a { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="photo" src="https://github.com/mackenney-dev.png?size=460" alt="Manuel Mackenney" width="300" height="300">
+    <h1>Manuel Mackenney</h1>
+    <a href="https://github.com/mackenney-dev">github.com/mackenney-dev</a>
+  </header>
+  <ul>
+    <li><a href="https://github.com/mackenney-dev/Factorio-tde"><strong>Tower Defense Evolution</strong><small>Factorio mod · Lua</small></a></li>
+    <li><a href="https://github.com/mackenney-dev/DariusDmgCalculator"><strong>Darius Damage Calculator</strong><small>League of Legends tool · Python</small></a></li>
+    <li><a href="https://github.com/mackenney-dev/University_complejidad"><strong>Sorting Algorithm Lab</strong><small>University project · Python</small></a></li>
+    <li><div><strong>Groundwork</strong><small>Minecraft mod in progress · Java with Claude</small></div></li>
+    <li><a href="https://github.com/mackenney-dev/EDD_university_project"><strong>Car Dealership Manager</strong><small>University project · Python</small></a></li>
+    <li><a href="https://github.com/mackenney-dev/discord-birthday-bot"><strong>Discord Birthday Bot</strong><small>Discord bot · Python</small></a></li>
+  </ul>
+</main>
+</body>
+</html>
