@@ -24,6 +24,10 @@ li > a:hover { border-color: #6b7f97; background: #19212a; }
 a:focus-visible { outline: 2px solid #8ab4e8; outline-offset: 3px; }
 strong { display: block; margin-bottom: 4px; font-size: 20px; font-weight: 600; line-height: 1.25; }
 small { font-size: 15px; color: #9aa4b0; }
+section + section { margin-top: 28px; }
+h2 { margin-bottom: 10px; font-size: 20px; font-weight: 600; }
+li p { margin-top: 6px; font-size: 15px; color: #c3cbd4; }
+.wide { grid-column: 1 / -1; }
 @media (max-width: 1000px) {
   main { grid-template-columns: 1fr; gap: 36px; align-content: center; max-width: 640px; }
   .photo { width: 168px; }
@@ -39,6 +43,9 @@ small { font-size: 15px; color: #9aa4b0; }
     <h1>Manuel Mackenney</h1>
     <a href="https://github.com/mackenney-dev">github.com/mackenney-dev</a>
   </header>
+  <div>
+  <section>
+  <h2>Projects</h2>
   <ul>
     <li><a href="https://github.com/mackenney-dev/Factorio-tde"><strong>Tower Defense Evolution</strong><small>Factorio mod · Lua</small></a></li>
     <li><a href="https://github.com/mackenney-dev/DariusDmgCalculator"><strong>Darius Damage Calculator</strong><small>League of Legends tool · Python</small></a></li>
@@ -47,6 +54,15 @@ small { font-size: 15px; color: #9aa4b0; }
     <li><a href="https://github.com/mackenney-dev/EDD_university_project"><strong>Car Dealership Manager</strong><small>University project · Python</small></a></li>
     <li><a href="https://github.com/mackenney-dev/discord-birthday-bot"><strong>Discord Birthday Bot</strong><small>Discord bot · Python</small></a></li>
   </ul>
+  </section>
+  <section>
+  <h2>Experience and studies</h2>
+  <ul>
+    <li><div><strong>Pareto IA</strong><small>Internship</small><p>My first internship. I wrote the code by hand, without AI.</p></div></li>
+    <li><div><strong>Universidad Central de Chile</strong><small>Student</small><p>Also helped a professor with research work.</p></div></li>
+  </ul>
+  </section>
+  </div>
 </main>
 </body>
 </html>
