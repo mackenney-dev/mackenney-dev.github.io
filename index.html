@@ -16,7 +16,7 @@ main { display: grid; grid-template-columns: 300px 1fr; gap: 56px; align-items: 
 .photo { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: 50%; border: 1px solid #3d444d; background: #151b23; }
 h1 { margin: 24px 0 6px; font-size: 34px; font-weight: 600; line-height: 1.1; letter-spacing: -.02em; }
 a { color: inherit; text-decoration: none; }
-header a { color: #8ab4e8; text-decoration: underline; text-underline-offset: 4px; }
+header a { display: table; margin-top: 6px; color: #8ab4e8; text-decoration: underline; text-underline-offset: 4px; }
 ul { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 0; list-style: none; }
 li > * { display: block; height: 100%; padding: 24px; border: 1px solid #2b3440; border-radius: 10px; background: #141a21; }
 li > a { transition: border-color .15s, background .15s; }
@@ -42,6 +42,7 @@ li p { margin-top: 6px; font-size: 15px; color: #c3cbd4; }
     <img class="photo" src="https://github.com/mackenney-dev.png?size=460" alt="Manuel Mackenney" width="300" height="300">
     <h1>Manuel Mackenney</h1>
     <a href="https://github.com/mackenney-dev">github.com/mackenney-dev</a>
+    <a href="mailto:manuelmackcorrea4@gmail.com">manuelmackcorrea4@gmail.com</a>
   </header>
   <div>
   <section>
@@ -58,9 +59,9 @@ li p { margin-top: 6px; font-size: 15px; color: #c3cbd4; }
   <section>
   <h2>Experience and studies</h2>
   <ul>
-    <li><div><strong>Pareto IA</strong><small>Internship</small><p>My first internship. I wrote the code by hand, without AI.</p></div></li>
-    <li><div><strong>Academic research</strong><small>Universidad Central de Chile</small><p>Worked with a professor on a research project.</p></div></li>
-    <li class="wide"><div><strong>Universidad Central de Chile</strong><small>Student</small></div></li>
+    <li><div><strong>Pareto IA</strong><small>Internship</small><p>Data parsing with regex, graph traversal and pathfinding (BFS and DFS), memoization, grid and state simulations, and basic instruction interpreters. I optimized brute-force solutions to run faster. All coded by hand, without AI.</p></div></li>
+    <li><div><strong>Academic research</strong><small>Universidad Central de Chile · Aug to Dec</small><p>Worked with a professor on a research project. I wrote the code, ran the tests and made predictions from the results.</p></div></li>
+    <li class="wide"><div><strong>Universidad Central de Chile</strong><small>Student, Computer and Informatics Engineering</small><p>The degree covers programming, data structures, algorithm complexity, databases, operating systems, networks and distributed systems, software engineering and quality, artificial intelligence, data mining, statistics.</p><p>Added in the newest plan: cybersecurity, data engineering and governance, a big data project, emerging technologies.</p></div></li>
   </ul>
   </section>
   </div>
